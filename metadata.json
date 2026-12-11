@@ -1,0 +1,6 @@
+{
+  "name": "CampusLink",
+  "description": "AI-assisted campus helpdesk and orbital complaint triage mission control for students, staff, and welfare teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
